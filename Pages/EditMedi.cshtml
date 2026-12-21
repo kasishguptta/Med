@@ -1,0 +1,69 @@
+﻿@page
+@model Med.Pages.EditMediModel
+
+<style>
+    body {
+        background-color: blue;
+        font-family: Arial;
+        color: darkblue;
+    }
+
+    h2 {
+        text-align: center;
+        color: darkred;
+    }
+
+    form {
+        width: 400px;
+        margin: auto;
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    input {
+        width: 95%;
+        padding: 8px;
+        margin: 8px 0;
+    }
+
+    button {
+        background-color: darkblue;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+
+<h2>Edit Medicine Details</h2>
+
+<form method="post">
+
+    <label>ID</label>
+    <input asp-for="ID" />
+
+    <label>Name</label>
+    <input asp-for="Name" />
+
+    <label>Date of Purchase</label>
+    <input asp-for="DatePur" type="date" />
+
+    <label>Current Date</label>
+    <input asp-for="CurDate" type="date" />
+
+    <label>Expiry Date</label>
+    <input asp-for="ExpyDate" type="date" />
+
+    <label>Qty Price</label>
+    <input asp-for="Price" />
+
+    <button type="submit">Update</button>
+
+    <a href="/Medin">Cancel</a> <!-- At noon 5:26 pm -->
+
+</form>
+
+
+@{
+}

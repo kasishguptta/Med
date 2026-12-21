@@ -1,0 +1,54 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<style>
+    body {
+        background-color: lightblue;
+        font-family: Arial;
+    }
+
+    h1 {
+        color: darkred;
+        margin-bottom: 30px;
+    }
+
+    .mybutton {
+        background-color: darkblue;
+        color: white;
+        padding: 15px 30px;
+        margin: 10px;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        text-decoration: none;
+        display: inline-block;
+    }
+
+        .mybutton:hover {
+            background-color: darkred;
+        }
+</style>
+
+<div class="text-center">
+
+    <h1 class="display-4">Welcome to Medicine</h1>
+
+    <br />
+
+    <a href="/Medi" class="mybutton">
+        Add Medicine
+    </a>
+
+    <a href="/Medin" class="mybutton">
+        View Medicine
+    </a>
+
+    <a href="/Connection" class="mybutton">
+        View Connection
+    </a>
+
+
+</div>

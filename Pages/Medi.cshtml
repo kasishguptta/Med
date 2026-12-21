@@ -1,0 +1,70 @@
+﻿@page
+@model Med.Pages.MediModel
+<h2>Medicine Information</h2>
+
+<style>
+
+    body {
+        background-color: blue;
+        font-family: Arial;
+        color: white;
+    }
+</style>
+
+<form method="post">
+
+    <table cellpadding="8">
+
+        <tr>
+            <td>ID:</td>
+            <td>
+                <input asp-for="ID" />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Name:</td>
+            <td>
+                <input asp-for="Name" />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Date of Purchase:</td>
+            <td>
+                <input asp-for="DatePur" type="date" />
+            </td>
+        </tr>
+        <tr>
+            <td>Curr. Date:</td>
+            <td>
+                <input asp-for="CurDate" type="date" />
+            </td>
+        </tr>
+        <tr>
+            <td>Expiry Date:</td>
+            <td>
+                <input asp-for="ExpyDate" type="date" />
+            </td>
+        </tr>
+
+        <tr>
+            <td>Qty Price:</td>
+            <td>
+                <input asp-for="Price" />
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <button type="submit">Save Medicine</button>
+                <button type="reset">Clear</button>
+            </td>
+        </tr>
+
+    </table>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Message))
+{
+    <h3>@Model.Message</h3>
+}
